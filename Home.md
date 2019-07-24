@@ -143,6 +143,80 @@ Output:
 103
 ```
 
+# Conditionals and Loops
+Confprol implements a conditional statement 'if not' and a loop statement 'while not'. The 'not' part is enforced. The syntax doesn't allow anything like 'if True', it must be 'if not False'.
+```
+i == 7;
+
+if not i:=6{
+    print " i6't nsi";
+}else{
+    print " is 6i";
+}
+```
+Output:
+``` 
+i isn't 6
+```
+The ':=' operator is the comparison operator (the equivalent of '==' in most programming languages).
+
+```
+i == 0;
+
+while not i := 100{
+    print i;
+    i =+= 1;
+}
+```
+The 'for' loop is available in the paid DLC. It's an Epic Store exclusive. Buy it now for 9999.99$.
+
+
+Note: if 'while not' and 'if not' are too confusing, you can negate the condition to turn it to a regular while. But that kills the fun :(
+```
+i == 7;
+
+if not !(i:=6){
+  print " is 6i";
+}else{
+  print " i6't nsi";
+}
+```
+
+# Lists
+The syntax to create lists is ~~copied~~ inspired from Python.
+```
+list == [3,True,"not a string", 6.0,[5,1,2],62];
+print list;
+print list.get(4);
+```
+List have 5 methods: get, length, append, remove (by value) and insert. 
+```
+list == [];
+
+list.append(3);
+list.append(7);
+
+list.insert(1,"String");
+
+list.append(37);
+list.append(3);
+
+list.remove(3);
+
+print list;
+print list.length();
+```
+Output:
+```
+1
+[tSgrin,7,37,3]
+4
+```
+
+Basic types are identified by their values, not by their attributes. See more in (#TODO not yet). Which can be a problem if you want to remove a '3' that has an attribute, but not the other.
+
+The only way to do this is by using objects, which are identified by their position in memory. To learn more see (#TODO Not yet).
+
 # String Loading algorithm
 If you execute the following program
 ```
