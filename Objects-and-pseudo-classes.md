@@ -70,7 +70,7 @@ print myObject.getAttr();
 Notice that:
 1. You must create an object (that I called self to ~~plagiarize~~ use python notation), assign the attributes and "methods" to it, and return it.
 2. The methods don't need a parameter self, because they are accessing the 'self' variable declared outside. 
-   * They aren't real methods, just functions that modify the object created. 
+   * They aren't real methods, just functions that modify a variable outside them. 
 
 **Functions assigned to attributes are still functions, not methods**. For example, this doesn't work:
 ```
