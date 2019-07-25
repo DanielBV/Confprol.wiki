@@ -24,6 +24,7 @@ print evalX(bool) := evalX(bool);
 @useless_comment ( Always returns True, because in the first evalX the axis of boolean changed to X)
 ```
 
+There isn't a way to determine the axis or value of a quantic boolean without measuring it (which might destroy the original value and the original axis). You can't make a copy either (No-cloning theorem).
 
 ### Other booleans 
 #### TrueExceptFridays
