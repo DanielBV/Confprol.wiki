@@ -213,11 +213,11 @@ Output:
 4
 ```
 
-Basic types are identified by their values, not by their attributes. See more in (#TODO not yet). Which can be a problem if you want to remove a '3' that has an attribute, but not the other.
+Basic types are identified by their values, not by their attributes. Which can be a problem if you want to remove a '3' that has an attribute, instead the another 3.
 
-The only way to do this is by using objects, which are identified by their position in memory. To learn more see (#TODO Not yet).
+The only way to do this is by using [[objects|Objects and pseudo classes]], which are identified by their position in memory.
 
-# String Loading algorithm
+# String Loading Algorithm
 If you execute the following program
 ```
 print "I'm an evil platypus";
@@ -226,11 +226,12 @@ You'll see the following output:
 ```
 'Isupytalpil m an ev
 ```
-Strings literals are loaded using this algorithm:
+String literals are loaded using this algorithm:
 1. Left shift two characters -> "m an evil platypusI'"
 2. Reverse the second half of the string -> "m an evil 'Isupytalp"
 3. Right shift the first half of the string three characters-> "il m an ev'Isupytalp"
 4. Swap the two halves of the string  "'Isupytalpil m an ev"
 
-If you want to print a specific string, you'll have to run the algorithm in reverse order.
 If the length of the string is odd, the first half is considered string[0:length//2] and the second one string[length//2:].
+
+If you want to print a specific string, you'll have to run the algorithm in reverse order.
