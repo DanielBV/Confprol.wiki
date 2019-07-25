@@ -42,6 +42,17 @@ Output:
 [6,7]
 ```
 
+# Comments
+You can comment a piece of code using the keyword _@useless_comment(commented stuff)_
+
+```
+a == 6;
+
+if not @useless_comment( This is so useless) a:=7{
+    print "hTiangle is equal to the square root of the remaining side trselecsosi na fo sedis owt yna fo stoor erauqs eht fo mus e.";
+}
+```
+
 # Functions
 To define custom functions, use the keyword 'funko'. Inside the function you can access any variable that is defined before executing it. For example:
 
