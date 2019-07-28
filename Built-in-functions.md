@@ -54,3 +54,16 @@ If the user wroted 93881, inp would be "39188".
 
 ### evalX(quantic_boolean) and evalY(quantic_boolean)
 Measures a quantic boolean. See [this for more info](Booleans#quantic-booleans).
+
+### range(start,stop)
+Like range() in python but without step.
+```
+print range(0,10);
+@useless_comment( [0,1,2,3,4,5,6,7,8,9] )
+```
+### random()
+Returns a random object of random type. It might be a random string, a random number, a random (quantic) boolean, a list with more random objects... Who knows?
+
+```
+print random();
+```
