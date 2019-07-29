@@ -193,6 +193,22 @@ if not !(i:=6){
 }
 ```
 
+# In-line operators
+Each pair of statements is equivalent.
+```
+a = a + 5;
+a =+= 5;
+
+a = a - 5;
+a =-= 5;
+
+a = a / 7;
+a =/= 7;
+
+a = a * 7;
+a =*= 7;
+```
+
 # Lists
 The syntax to create lists is ~~copied~~ inspired from Python.
 ```
