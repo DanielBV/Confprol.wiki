@@ -8,7 +8,8 @@ b == False;
 ``` 
 
 ### Quantic booleans
-Confrol implements booleans in two quantic axis: X and Y. This booleans must be evaluated on a axis, using the functions _evalX_ and _evalY_. 
+Quantic Booleans are defined by two properties: Its value (True or False) and its axis. They can't be used as regular booleans and must be evaluated in an axis (using the functions _evalX_ and _evalY_) to get their boolean value.
+
 
 ```
 bool == xTrue;
@@ -21,7 +22,7 @@ bool == yFalse;
 print evalX(bool) := True; @useless_comment( 50% True, 50% False)
 
 print evalX(bool) := evalX(bool);
-@useless_comment ( Always returns True, because in the first evalX the axis of boolean changed to X)
+@useless_comment ( Always returns True, because in the first evalX the axis of 'bool' changed to X)
 ```
 
 There isn't a way to determine the axis or value of a quantic boolean without measuring it (which might destroy the original value and the original axis). You can't make a copy either (No-cloning theorem).
@@ -32,7 +33,7 @@ There isn't a way to determine the axis or value of a quantic boolean without me
 a == TrueExceptFridays;
 print a := True;
 ```
-Prints True if the date of the computer isn't set to a Friday. 
+Evaluates to True if the date of the computer isn't set to a Friday. 
 
 There isn't a boolean for every day of the week, just for Fridays. Who would want a boolean that is True except Sundays? That's ridiculous.
 
