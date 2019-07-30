@@ -1,4 +1,4 @@
-Confprol is a dynamic typed language that tweaks common programming concepts to make them more confusing.
+Confprol is a dynamically typed language that tweaks common programming concepts to make them more confusing.
 
 # Hello World
 ```
