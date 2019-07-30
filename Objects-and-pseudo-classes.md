@@ -1,4 +1,4 @@
-Basic types are compared by value. Two variables with the value '3' are considered equal, even if one variable has more attributes than the other.
+Basic types are compared by value. Two variables with the value '3' are considered equal, even if one has more attributes than the other.
 
 Example
 ```
@@ -12,7 +12,7 @@ Output:
 True
 ```
 
-This might be a problem if you want to delete an element from a list that has an attribute without deleting another element that has the same value, but not that attribute. To solve this problem you can use objects.
+This might be a problem if you want to delete a specific instance of a value. To solve it you can use objects.
 
 
 ## Objects
