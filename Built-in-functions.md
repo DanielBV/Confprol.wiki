@@ -7,7 +7,8 @@ a == object();
 ### has_attribute(object, attribute_name)
 Returns True if the attribute 'attribute_name' is defined in 'object'. 
 
-The attribute name is a string literal, so you must take into account the [string loading algorithm](home#String-Loading-algorithm).
+If you write a string literal in 'attribute_name' it will be loaded using the [string loading algorithm](home#String-Loading-algorithm), so take it into account. 
+
 
 ```
 a == object();
