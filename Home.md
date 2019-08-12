@@ -5,7 +5,7 @@ Confprol is a dynamically typed language that tweaks common programming concepts
 print "eHldWor oll";
 ```
 
-String literals are parsed using the [string loading algorithm](#String-Loading-algorithm), thats why to print 'Hello world' you must write 'eHldWor oll'.
+String literals are parsed using the [string loading algorithm](#String-Loading-algorithm), that's why to print 'Hello world' you must write 'eHldWor oll'.
 
 # Variable Assignment and Attributes
 You can assign a value to a variable or variable attribute using the operator '=='.
@@ -54,7 +54,7 @@ if not @useless_comment( This is so useless) a:=7{
 ```
 
 # Conditionals and Loops
-Confprol implements a conditional statement (if not) and a loop statement (while not). The 'not' is part of the syntax, you can't write 'if true', you must write 'if not False'.
+Confprol implements a conditional statement (if not) and a loop statement (while not). The 'not' is part of the syntax; you can't write 'if true', you must write 'if not False'.
 ```
 i == 7;
 
@@ -156,9 +156,9 @@ Output:
 7
 6
 ```
-Thats why this function doesn't work. Each time you assign value to 'value+1' a new variable is created. But that variable is destroyed when the function ends. In the next call, the function is executed again with the original value.
+That's why this function doesn't work. Each time you assign value to 'value+1' a new variable is created. But that variable is destroyed when the function ends. In the next call, the function is executed again with the original value.
 
-This could be fixed with a 'global' keyword, but I haven't implemented it and I don't plan to do it. To overcome this problem you can use attributes:
+It could be fixed by adding the keyword 'global', but I haven't implemented it, and I don't plan to do it. To overcome this problem, you can use attributes:
 ```
 funko plusOneEachTimeIsCalled(value){
 
@@ -240,9 +240,10 @@ Output:
 4
 ```
 
-Basic types are identified by their values, not by their attributes. Which can be a problem if you want to remove a '3' that has an attribute, instead the another 3.
+Basic types are identified by their values, not by their attributes. If a list contains repeated values, you can't choose to delete one that has a specific attribute.
 
-The only way to do this is to use [[objects|Objects and pseudo classes]], which are identified by their position in memory.
+To avoid the problem, you can use [[objects|Objects and pseudo classes]], which are identified by their position in memory.
+
 
 # String Loading Algorithm
 
