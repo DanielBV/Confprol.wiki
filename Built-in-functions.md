@@ -51,7 +51,7 @@ inp == ask_user_to_type_words_to_use_them_for_something("nEt required to conquer
 
 print inp;
 ```
-If the user wroted 93881, inp would be "39188".
+If the user wrote 93881, inp would be "39188".
 
 ### evalX(quantic_boolean) and evalY(quantic_boolean)
 Measures a quantic boolean. See [this for more info](Booleans#quantic-booleans).
