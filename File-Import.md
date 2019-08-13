@@ -14,7 +14,7 @@ the_cake_is_a_pie.conf (in the same folder as the main file):
 ```
 
 
-print "hTcutedexe si si";
+print "hTexecuteden eb sah si";
 
 
 evil == True;
@@ -29,7 +29,7 @@ number == 6;
 Output:
 ```
 Executed before the import
-This is executed
+This has been executed
 True
 6
 ```
