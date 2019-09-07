@@ -258,3 +258,15 @@ The algorithm is:
 If the length of the string is odd, the first half is considered string[0:length//2] and the second one string[length//2:].
 
 To load a specific string, run the algorithm in reverse order.
+
+The escape characters are applied **after** the string is loaded.With the exception of the double quote (\") Example:
+```
+print "Just one \n line";
+print "nOer \" lineothnAn\enil e"; @useless_comment("One line\nAnother \" line")
+```
+Output:
+```
+uJenil ne \st on
+One line
+Another " line
+```
