@@ -210,7 +210,7 @@ a =*= 7;
 ```
 
 # Lists
-The syntax to create a list is ~~copied~~ inspired from Python.
+The syntax to create a list is ~~copied~~ inspired by Python.
 ```
 list == [3,True,"not a string", 6.0,[5,1,2],62];
 print list;
